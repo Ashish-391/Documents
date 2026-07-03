@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Eurostat 2026_CICD"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "38e13a61-dd7d-457f-990a-74535e5a7ff7"
+  }
+}
